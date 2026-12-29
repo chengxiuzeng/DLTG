@@ -15,7 +15,7 @@
 | Smart Web Element Locators| Open-source | Aweb-element localization tool based on natural-language descriptions and AI-based similarity matching. | https://anonymous.4open.science/r/ACCMI2024Submission-EE34/README.md |
 | WhiteFox | Open-source | A white-box compiler-fuzzing tool based on LLMs. It analyzes source code of compiler optimizations to generate descriptions of trigger conditions, and synthesizes high-quality test programs. | https://github.com/ise-uiuc/WhiteFox |
 | Test Case Generator | Open-source | Converts LLM-generated CSV test cases into executable ST code and integrates with the MATTEC transpiler and the GCC compiler. | https://github.com/hkoziolek/LLM-CodeGen-TestGen |
-| LIBRO | Open-source | Generates bug-reproducing tests from bug reports and ranks them using a post-processing pipeline. | https://github.com/coinse/libro-journal-artifact |
+| LIBRO | Open-source | Generates bug-reproducing tests from bug reports and ranks them using a post-processing pipeline. | https://github.com/coinse/libro |
 | Quality Analyzer | Open-source | Automatically evaluates the quality of generated test cases. | https://doi.org/10.6084/m9.figshare.25983166 |
 | CoverUp | Open-source | An automated test-generation tool that uses coverage-guided prompting with LLMs to create high-coverage Python tests. | https://github.com/plasma-umass/coverup |
 | ASTER | Open-source | A multi-language unit-test-generation tool that uses static analysis-guided LLMs to produce natural, high-coverage tests for Java and Python. | https://github.com/aster-test-generation/aster |
