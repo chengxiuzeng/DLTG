@@ -10,7 +10,7 @@
 | ChatUniTest | Open-source | A suite of tools for generating Java unit tests using LLMs, with mechanisms for handling context and repairing errors. | https://github.com/ZJU-ACES-ISE/ChatUniTest |
 | ChatTester | Open-source | Generates and optimizes Java unit tests through ChatGPT. | https://github.com/FudanSELab/ChatTester/tree/main |
 | LLM4Fin | Open-source | Uses an LLM to automatically generate high-coverage test cases from natural-language business rule documents for Fintech software acceptance testing. | https://github.com/13luoyu/intelligent-test |
-| HITS | Open-source | Generates high-coverage unit tests for complex Java methods using an LLM and method slicing. | https://github.com/eecshop/HITS |
+| HITS | Open-source | Generates high-coverage unit tests for complex Java methods using an LLM and method slicing. | https://github.com/eecshope/HITS |
 | TestSpark | Open-source | A plugin for IntelliJ IDEA that enables users to generate Java unit tests using EvoSuite and an LLM. | https://github.com/jetBrains-Research/TestSpark |
 | Smart Web Element Locators| Open-source | Aweb-element localization tool based on natural-language descriptions and AI-based similarity matching. | https://anonymous.4open.science/r/ACCMI2024Submission-EE34/README.md |
 | WhiteFox | Open-source | A white-box compiler-fuzzing tool based on LLMs. It analyzes source code of compiler optimizations to generate descriptions of trigger conditions, and synthesizes high-quality test programs. | https://github.com/ise-iuuc/WhiteFox |
