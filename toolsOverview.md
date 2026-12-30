@@ -1,6 +1,6 @@
-| Tool Name | Overview | Developer | Availability | License | Industry Deployment Evidence | Resource Link |
+| Tool Name | Overview | Developer | Availability | License | Industry Deployment Evidence | Repository Link |
 |---|---|---|---|---|---|---|
-| Deepfuzz | Automatically (and continuously) generates well-formed C programs to fuzz test C compilers. | Academic | Open-source | Not reported | Not reported | https://github.com/s3team/DeepFuzz |
+| Deepfuzz | Automatically (and continuously) generates well-formed C programs to fuzz test C compilers. | Academic | Open-source | Not reported | Not reported | [repo](https://github.com/s3team/DeepFuzz) |
 | PySE | Automatically generates worst-case test inputs using RL to stress-test Python programs. | Academic | Open-source | Not reported | Not reported | https://bitbucket.org/heltx979/pyse |
 | Humanoid | An automated black-box Android app-testing tool based on DNN. | Academic | Open-source | Not reported | Industrial dataset | https://github.com/yzygitzh/Humanoid |
 | DeepSQLi | Automatically generates SQL-injection test cases by learning semantic knowledge from SQL statements. | Academic | Open-source | GPL-3.0 | Industrial dataset | https://github.com/COLA-Laboratory/issta2020 |
