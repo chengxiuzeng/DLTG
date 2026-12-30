@@ -10,7 +10,7 @@
   </tr>
   <tr>
     <td>Deepfuzz</td>
-    <td>Automatically (and continuously) generates well-formed C programs <br> to fuzz test C compilers.</td>
+    <td>Automatically (and continuously) generates well-formed C programs to fuzz test C compilers.</td>
     <td>Academic</td>
     <td>Open-source</td>
     <td>Not reported</td>
@@ -159,7 +159,7 @@
     <td>Open-source</td>
     <td>Not reported</td>
     <td>Not reported</td>
-    <td>shturl.cc/rM4ar9tmjI9SXdB4Asg0hQoextOyR4W14Y</td>
+    <td>https://doi.org/10.6084/m9.figshare.25983166</td>
   </tr>
   <tr>
     <td>CoverUp</td>
